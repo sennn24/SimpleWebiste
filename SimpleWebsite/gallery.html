@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Gallery</title> 
+
+    <style>
+        /* format ng buong page */
+        body {
+            font-family: Arial, Helvetica, sans-serif;  /* font ay Arial para simple at malinaw */
+            background-color: #e6e6e6;                 /* monotone gray background (mas halata kaysa puti) */
+            color: black;                              /* kulay ng text, itim */
+            margin: 20px;                              /* may space sa gilid */
+            padding: 0;                                /* walang extra padding */
+            line-height: 1.6;                          /* spacing ng bawat linya */
+        }
+
+        /* nav bar, eto yung menu sa taas */
+        nav {
+            margin-bottom: 25px;                       /* layo ng nav sa susunod na element */
+        }
+        nav a {
+            margin-right: 12px;                        /* space sa pagitan ng mga links */         
+            color: blue;                               /* asul po yung kulay nung link */
+            text-decoration: underline;                /* may underline */
+            font-size: 1em;                            /* basic size lang */
+        }
+
+        /* header, yung "Gallery" */
+        h1 {
+            font-family: "Times New Roman", Times, serif;  /* font ay Times New Roman */
+            font-size: 2.2em;                               /* medyo mas malaki */
+            font-weight: bold;                              /* pampakapal ng text */
+            margin: 20px 0;                                 /* space sa taas at baba */
+        }
+
+        /* subheader maikling description */
+        h2 {
+            font-family: "Times New Roman", Times, serif;  /* font ay Times New Roman */
+            font-size: 1.5em;                              /* mas maliit ng konti sa h1 */
+            font-weight: bold;                             /* makapal din */
+            margin-top: 30px;                              /* space sa taas */
+            margin-bottom: 15px;                           /* space sa baba */
+            color: #1a3b3b;                                /* dark teal, konting kulay lang */
+        }
+
+        /* paragraphs para sa mga captions ng pic */
+        p {
+            font-family: Verdana, Geneva, sans-serif;  /* font na gamit Verdana */
+            margin: 10px 0 20px 0;                     /* space taas-baba ng paragraph */
+            max-width: 850px;                          /* mas malapad para mukhang busy */
+        }
+
+        /* ginamitan po ng image group para organized at ginawa kong div para magkagroup po*/
+        .image-group {
+            display: flex;                 /* ADDED: flexbox para pantay ang images */
+            flex-wrap: wrap;               /* ADDED: lilipat sa next line kung di kasya */
+            gap: 20px;                     /* ADDED: space sa pagitan ng mga images */
+            margin-bottom: 40px;           /* space sa baba ng bawat grupo */
+            justify-content: center;       /* ADDED: nasa gitna lahat ng images */
+        }
+
+        /* indi image box para may caption po*/
+        .image-item {
+            flex: 1 1 250px;               /* ADDED: minimum width bawat image */
+            max-width: 320px;              /* kasya pati caption */
+            text-align: center;            /* ADDED: caption nasa gitna */
+        }
+
+        /* para pare-pareho style nung mga images*/
+        img {
+            border: 2px solid #ddd;        /* light grey border */
+            padding: 5px;                  /* konting space sa border */
+            border-radius: 8px;            /* bahagyang bilog na sulok */
+            background: white;             /* puti background sa border */
+            width: 100%;                   /* ADDED: sakupin ang container width */
+            height: auto;                  /* ADDED: auto adjust height */
+            display: block;                /* nasa sariling linya */
+        }
+
+        /* format nung mga simpleng caption sa baba ng image */
+        .caption {
+            font-family: Verdana, Geneva, sans-serif;  /* Verdana gaya ng paragraphs */
+            font-size: 0.9em;                          /* mas maliit ng konti */
+            color: #3a5e5e;                            /* dark teal */
+            margin-top: 8px;                           /* space sa taas ng caption */
+            text-align: center;                        /* nasa gitna */
+        }
+
+        /* para sa footer note sa pinaka huli */
+        .footer-note {
+            font-family: "Courier New", Courier, monospace;  /* font na ginamit Courier */
+            margin-top: 40px;                                /* space sa taas */
+            padding-top: 20px;                               /* extra space */
+            border-top: 2px dashed #aac9c0;                  /* dashed line */
+            font-style: italic;                              /* naka-slant */
+            text-align: center;                              /* nasa gitna */
+        }
+    </style>
+</head>
+<body>
+
+<!--Nav ng website — eto yung mga link pa-iba-ibang page-->
+<nav>
+    <a href="homepage.html">Home</a>      <!-- balik lang po sa homepage -->
+    <a href="about.html">About Me</a>     <!-- patungkol sa akin -->
+    <a href="gallery.html">Gallery</a>    <!-- gallery web page na pinapagawa, eto po current page -->
+</nav>
+
+<h1>Gallery</h1> <!--header po ay naka-Times New Roman-->
+
+<h2>📁 School & Programming</h2> <!--unang section ng gallery-->
+<div class="image-group">
+    <div class="image-item">
+        <img src="ca95cb81-b6ea-4cf4-b7ad-01e35baed9ee.jpg" alt="MySql Console Query Work"> <!--MySQL query na screenshot-->
+        <div class="caption">MySQL Console Query — ginagawa ko po ito sa database subject</div> <!-- caption sa baba -->
+    </div>
+
+    <div class="image-item">
+        <img src="8717e194-0755-41e0-a54e-15cc4afddb87.jpg" alt="phpMyadmin Database Making"> <!--practice sa phpMyAdmin database design-->
+        <div class="caption">phpMyAdmin Database Design</div> <!--simpleng caption -->
+    </div>
+
+    <div class="image-item">
+        <img src="6e84a549-aa05-4926-95cf-d731e1f02f2a.jpg" alt="Java OOP Activity"> <!--gumagawa ng oop activity-->
+        <div class="caption">Learning OOP with the use of Java</div> <!--description ng pic-->
+    </div>
+
+    <div class="image-item">
+        <img src="0307a56a-1d88-4d38-8a0f-87f310865528.jpg" alt="Codechum Practice"> <!--nagaaral sa codechum-->
+        <div class="caption">Using Codechum to learn about Data Structures</div> <!--data structure coding na pinapagawa-->
+    </div>
+</div>
+
+<h2>🏸 Hobbies & Interests</h2> <!--hobbies saka interest na section po-->
+<div class="image-group">
+    <div class="image-item">
+        <img src="4cc1baf8-b5da-4782-8a56-c9edff21cd6c.jpg" alt="Playing Badminton"> <!--size ng pic-->
+        <div class="caption">Playing Badminton</div> <!--IMPROVED: mas malinaw caption -->
+    </div>
+    <div class="image-item">
+        <img src="838d74b8-0cbb-46f4-8a4f-67b0bd0da947.jpg" alt="Watching in cinemas"> <!--nood sine-->
+        <div class="caption">Watching Films</div> <!--IMPROVED: mas formal wording -->
+    </div>
+    <div class="image-item">
+        <img src="289ca18b-9fd5-49e4-9194-183033d2cecb.jpg" alt="Taking a photo of the sceneries"> <!--dimension ng pic-->
+        <div class="caption">Photography</div> <!--one word caption nung pic-->
+    </div>
+    <div class="image-item">
+        <img src="f93fafc5-5dff-4e17-af2b-d30f40bb5a9a.jpg" alt="Simple sunset picture"> <!--dimension ng pic -->
+        <div class="caption">Sunset View</div> <!--caption ng pic-->
+    </div>
+</div>
+
+<div class="footer-note">© 2026 Karl Eiscen N. Reyes — Student Website Project</div> <!--ADDED: simpleng footer para as an pagkakilanlan manlang po-->
+
+</body>
+</html>

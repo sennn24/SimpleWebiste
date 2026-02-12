@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>About Me</title> 
+
+    <style>
+        /* body format ng buong page */
+        body {
+            font-family: Arial, Helvetica, sans-serif;  /* font ay Arial para simple at malinaw */
+            background-color: #e0e0e0;                 /* monotone gray background (mas halata kaysa puti) */
+            color: black;                              /* kulay ng text, itim */
+            margin: 20px;                              /* may space sa gilid */
+            padding: 0;                                /* walang extra padding */
+            line-height: 1.6;                          /* spacing ng bawat linya */
+        }
+
+        /* nav bar, eto yung menu sa taas */
+        nav {
+            margin-bottom: 25px;                       /* layo ng nav sa susunod na element */
+        }
+        nav a {
+            margin-right: 12px;                        /* space sa pagitan ng mga links */         
+            color: blue;                               /* asul po yung kulay nung link */
+            text-decoration: underline;                /* may underline */
+            font-size: 1em;                            /* basic size lang */
+        }
+
+        /* header po nung "About Me" */
+        h1 {
+            font-family: "Times New Roman", Times, serif;  /* font ay Times New Roman */
+            font-size: 2.2em;                               /* medyo mas malaki */
+            font-weight: bold;                              /* pampakapal ng text */
+            margin: 20px 0;                                 /* space sa taas at baba */
+        }
+
+        /* nilagyan ng subheader tong mga to, Characteristics, Skills, Interests, Aspirations */
+        h2 {
+            font-family: "Times New Roman", Times, serif;  /* font ay Times New Roman */
+            font-size: 1.5em;                              /* mas maliit ng konti sa h1 */
+            font-weight: bold;                             /* makapal din */
+            margin-top: 25px;                              /* space sa taas */
+            margin-bottom: 10px;                           /* space sa baba */
+            color: #1a3b3b;                                /* dark teal, konting kulay lang */
+        }
+
+        /* font ng mga paragraphs ng introduksyon at aspirations */
+        p {
+            font-family: Verdana, Geneva, sans-serif;  /* font na gamit Verdana */
+            margin: 14px 0;                            /* space taas-baba ng paragraph */
+            max-width: 850px;                          /* mas malapad para mukhang busy */
+        }
+
+        /* list, mga naka-bullet */
+        ul {
+            margin: 12px 0;
+            padding-left: 20px;
+        }
+        li {
+            font-family: Verdana, Geneva, sans-serif;  /* font na gamit Verdana */
+            margin-bottom: 8px;                        /* space sa baba ng bawat list item */
+            max-width: 820px;                          /* konting bawas sa width para pumila nang maayos */
+        }
+
+        /* eto po para sa las aspirations message */
+        p:last-of-type {
+            font-family: "Courier New", Courier, monospace;  /* font na ginamit Courier */
+        }
+    </style>
+</head>
+<body>
+
+<!--Nav ng website — eto yung mga link pa-iba-ibang page-->
+<nav>
+    <a href="homepage.html">Home</a>      <!-- balik lang po sa homepage -->
+    <a href="about.html">About Me</a>     <!-- patungkol sa akin, eto po current page -->
+    <a href="gallery.html">Gallery</a>    <!-- gallery web page na pinapagawa -->
+</nav>
+
+<h1>About Me</h1> <!--header po naka-Times New Roman-->
+
+<p>Hi! I am Karl Eiscen N. Reyes, 19 yrs old, Filipino ethnicity. A second year Information Technology student at LSPU-SPCC. I am currently learning how to make a website in HTML and this website serves as a step in my learning journey.</p> <!--intro kopo naka-Verdana font -->
+
+<h2>Characteristics</h2> <!--maikling charac about sa sarili ko-->
+<p>I am persevering, a dedicated learner, passionate in tech, and a collaborative team player. I also value honesty and I try my best to finish what I start.</p> <!--charac ko po-->
+
+<h2>Skills</h2> <!--naka-Times font-->
+<ul> <!--ADDED: nilagay sa <ul> para mas organized ang list -->
+    <li>Basic programming in C# and Java.</li> <!--basic syntax lang alam-->
+    <li>Knowledge in Data Structures, Algorithms, and Simulation.</li> <!--naka-Verdana font gamet-->
+    <li>Beginner Database making, designing, and query using MySQL and phpMyAdmin.</li> <!--kunti lang po-->
+    <li>Familiar with Microsoft Office (Word, Excel, PowerPoint).</li> <!--medyo eme lang po-->
+</ul>
+
+<h2>Interests & Hobbies</h2> <!--naka-Times-->
+<ul> <!--ADDED: nilagay sa <ul> para mas organized ang list -->
+    <li>Becoming more proficient in making websites.</li> <!--naka-Verdana -->
+    <li>Database Management Systems.</li> <!-- naka-Verdana po-->
+    <li>Playing Badminton and mobile online games.</li> <!-- naka-Verdana font-->
+    <li>Watching films in any genre.</li> <!-- naka-Verdana gamet-->
+    <li>Taking photos of sceneries.</li> <!-- naka-Verdana gamit-->
+</ul>
+
+<h2>Aspirations</h2> <!-- naka-Times -->
+<p>I aspire to specialize in Database Management Systems (DBMS), designing efficient and scalable databases. My goal is to continuously grow my expertise in the industry and contribute to meaningful projects.</p> <!-- eto po yung end greeting, naka-Courier special font -->
+
+</body>
+</html>
